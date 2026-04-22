@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="NopCommerce Automation Suite" verbose="1">
+
+    <!-- Registration Module: One browser session for all registration tests -->
+    <test name="Registration Tests">
+        <classes>
+            <class name="com.nopcommerce.tests.RegistrationTest"/>
+        </classes>
+    </test>
+
+    <!-- Login Module: One browser session for all login tests -->
+    <test name="Login Tests">
+        <classes>
+            <class name="com.nopcommerce.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- Search Module: One browser session for all search tests -->
+    <test name="Search Tests">
+        <classes>
+            <class name="com.nopcommerce.tests.SearchTest"/>
+        </classes>
+    </test>
+
+    <!-- Wishlist Module: One browser session for all wishlist tests -->
+    <test name="Wishlist Tests">
+        <classes>
+            <class name="com.nopcommerce.tests.WishlistTest"/>
+        </classes>
+    </test>
+
+    <!-- Checkout Module: One browser session for all checkout tests -->
+    <test name="Checkout Tests">
+        <classes>
+            <class name="com.nopcommerce.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,179 @@
+<html>
+<head>
+<title>TestNG:  Search Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Search Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>7/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Mar 27 14:38:08 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>43 seconds (43427 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_001_ValidRegistration()'><b>TC_001_ValidRegistration</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>7</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_002_RegistrationWithInvalidEmail()'><b>TC_002_RegistrationWithInvalidEmail</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>2</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_003_DuplicateEmailRegistration()'><b>TC_003_DuplicateEmailRegistration</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>11</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_004_MandatoryFieldsValidation()'><b>TC_004_MandatoryFieldsValidation</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>1</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_005_WeakPasswordValidation()'><b>TC_005_WeakPasswordValidation</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>4</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_006_RegistrationWithoutNewsletter()'><b>TC_006_RegistrationWithoutNewsletter</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>6</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.RegistrationTest.TC_007_PasswordMismatch()'><b>TC_007_PasswordMismatch</b><br>Test class: com.nopcommerce.tests.RegistrationTest</td>
+<td></td>
+<td>4</td>
+<td>com.nopcommerce.tests.RegistrationTest@703580bf</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.LoginTest.TC_008_ValidLogin()'><b>TC_008_ValidLogin</b><br>Test class: com.nopcommerce.tests.LoginTest</td>
+<td></td>
+<td>4</td>
+<td>com.nopcommerce.tests.LoginTest@3d74bf60</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.LoginTest.TC_009_LoginWithWrongPassword()'><b>TC_009_LoginWithWrongPassword</b><br>Test class: com.nopcommerce.tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>com.nopcommerce.tests.LoginTest@3d74bf60</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.LoginTest.TC_010_LoginWithUnregisteredEmail()'><b>TC_010_LoginWithUnregisteredEmail</b><br>Test class: com.nopcommerce.tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>com.nopcommerce.tests.LoginTest@3d74bf60</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.LoginTest.TC_011_LoginWithInvalidCredentials()'><b>TC_011_LoginWithInvalidCredentials</b><br>Test class: com.nopcommerce.tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>com.nopcommerce.tests.LoginTest@3d74bf60</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.LoginTest.TC_012_LoginWithBlankFields()'><b>TC_012_LoginWithBlankFields</b><br>Test class: com.nopcommerce.tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>com.nopcommerce.tests.LoginTest@3d74bf60</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.LoginTest.TC_013_LogoutFunctionality()'><b>TC_013_LogoutFunctionality</b><br>Test class: com.nopcommerce.tests.LoginTest</td>
+<td></td>
+<td>6</td>
+<td>com.nopcommerce.tests.LoginTest@3d74bf60</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_014_ValidProductSearch()'><b>TC_014_ValidProductSearch</b><br>Test class: com.nopcommerce.tests.SearchTest<br>Parameters: Apple iCam</td>
+<td></td>
+<td>4</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_014_ValidProductSearch()'><b>TC_014_ValidProductSearch</b><br>Test class: com.nopcommerce.tests.SearchTest<br>Parameters: Leica T Mirrorless Digital Camera</td>
+<td></td>
+<td>4</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_014_ValidProductSearch()'><b>TC_014_ValidProductSearch</b><br>Test class: com.nopcommerce.tests.SearchTest<br>Parameters: Nikon D5500 DSLR</td>
+<td></td>
+<td>3</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_015_SearchWithNoResults()'><b>TC_015_SearchWithNoResults</b><br>Test class: com.nopcommerce.tests.SearchTest</td>
+<td></td>
+<td>3</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_016_SearchWithPartialKeyword()'><b>TC_016_SearchWithPartialKeyword</b><br>Test class: com.nopcommerce.tests.SearchTest</td>
+<td></td>
+<td>3</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_017_SearchWithSpecialCharacters()'><b>TC_017_SearchWithSpecialCharacters</b><br>Test class: com.nopcommerce.tests.SearchTest</td>
+<td></td>
+<td>3</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+<tr>
+<td title='com.nopcommerce.tests.SearchTest.TC_018_SearchWithCategoryFilter()'><b>TC_018_SearchWithCategoryFilter</b><br>Test class: com.nopcommerce.tests.SearchTest</td>
+<td></td>
+<td>4</td>
+<td>com.nopcommerce.tests.SearchTest@61df66b6</td></tr>
+</table><p>
+</body>
+</html>

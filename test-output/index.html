@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" />
+    <script type="text/javascript" src="jquery-3.4.1.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-NopCommerce_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-failed">NopCommerce Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span>C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">5 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-NopCommerce_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">30 methods, 1 failed,   29 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-NopCommerce_Automation_Suite" class="hide-methods failed suite-NopCommerce_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-NopCommerce_Automation_Suite -->
+                      <a href="#" panel-name="suite-NopCommerce_Automation_Suite" class="show-methods failed suite-NopCommerce_Automation_Suite"> (show)</a> <!-- show-methods failed suite-NopCommerce_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-NopCommerce_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_023_UpdateQuantityInCart">TC_023_UpdateQuantityInCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-NopCommerce_Automation_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-NopCommerce_Automation_Suite" class="hide-methods passed suite-NopCommerce_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-NopCommerce_Automation_Suite -->
+                      <a href="#" panel-name="suite-NopCommerce_Automation_Suite" class="show-methods passed suite-NopCommerce_Automation_Suite"> (show)</a> <!-- show-methods passed suite-NopCommerce_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-NopCommerce_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_001_ValidRegistration">TC_001_ValidRegistration</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_002_RegistrationWithInvalidEmail">TC_002_RegistrationWithInvalidEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_003_DuplicateEmailRegistration">TC_003_DuplicateEmailRegistration</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_004_MandatoryFieldsValidation">TC_004_MandatoryFieldsValidation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_005_WeakPasswordValidation">TC_005_WeakPasswordValidation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_006_RegistrationWithoutNewsletter">TC_006_RegistrationWithoutNewsletter</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.RegistrationTest" class="method navigator-link" hash-for-method="TC_007_PasswordMismatch">TC_007_PasswordMismatch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.LoginTest" class="method navigator-link" hash-for-method="TC_008_ValidLogin">TC_008_ValidLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.LoginTest" class="method navigator-link" hash-for-method="TC_009_LoginWithWrongPassword">TC_009_LoginWithWrongPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.LoginTest" class="method navigator-link" hash-for-method="TC_010_LoginWithUnregisteredEmail">TC_010_LoginWithUnregisteredEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.LoginTest" class="method navigator-link" hash-for-method="TC_011_LoginWithInvalidCredentials">TC_011_LoginWithInvalidCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.LoginTest" class="method navigator-link" hash-for-method="TC_012_LoginWithBlankFields">TC_012_LoginWithBlankFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.LoginTest" class="method navigator-link" hash-for-method="TC_013_LogoutFunctionality">TC_013_LogoutFunctionality</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_014_ValidProductSearch(Leica T Mirrorless Digital Camera)">TC_014_ValidProductSearch(Leica T Mirrorless Digital Camera)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_014_ValidProductSearch(Apple iCam)">TC_014_ValidProductSearch(Apple iCam)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_014_ValidProductSearch(Nikon D5500 DSLR)">TC_014_ValidProductSearch(Nikon D5500 DSLR)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_015_SearchWithNoResults">TC_015_SearchWithNoResults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_016_SearchWithPartialKeyword">TC_016_SearchWithPartialKeyword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_017_SearchWithSpecialCharacters">TC_017_SearchWithSpecialCharacters</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.SearchTest" class="method navigator-link" hash-for-method="TC_018_SearchWithCategoryFilter">TC_018_SearchWithCategoryFilter</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.WishlistTest" class="method navigator-link" hash-for-method="TC_019_AddProductsToWishlist">TC_019_AddProductsToWishlist</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.WishlistTest" class="method navigator-link" hash-for-method="TC_020_RemoveProductFromWishlist">TC_020_RemoveProductFromWishlist</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.WishlistTest" class="method navigator-link" hash-for-method="TC_021_MoveWishlistItemToCart">TC_021_MoveWishlistItemToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_022_AddSingleItemToCart">TC_022_AddSingleItemToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_024_RemoveItemFromCart">TC_024_RemoveItemFromCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_025_CheckoutAsRegisteredUser">TC_025_CheckoutAsRegisteredUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_026_BillingAddressValidation">TC_026_BillingAddressValidation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_027_ShippingMethodSelection">TC_027_ShippingMethodSelection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NopCommerce_Automation_Suite" title="com.nopcommerce.tests.CheckoutTest" class="method navigator-link" hash-for-method="TC_028_CheckOrderInMyAccount">TC_028_CheckOrderInMyAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-NopCommerce_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-NopCommerce_Automation_Suite" class="panel NopCommerce_Automation_Suite">
+          <div class="suite-NopCommerce_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.nopcommerce.tests.CheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_023_UpdateQuantityInCart">
+                  </a> <!-- TC_023_UpdateQuantityInCart -->
+                  <span class="method-name">TC_023_UpdateQuantityInCart</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: input[id^=&apos;product_enteredQuantity_&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.76, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\2457211\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53102}, goog:processID: 31012, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53102/devtoo..., se:cdpVersion: 145.0.7632.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9f0afde66dfb680c3cd82b25575e70c1
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.nopcommerce.pages.CartPage.updateQuantity(CartPage.java:47)
+	at com.nopcommerce.tests.CheckoutTest.TC_023_UpdateQuantityInCart(CheckoutTest.java:150)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NopCommerce_Automation_Suite-class-failed -->
+          <div class="suite-NopCommerce_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.nopcommerce.tests.SearchTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_014_ValidProductSearch(Leica T Mirrorless Digital Camera)">
+                  </a> <!-- TC_014_ValidProductSearch(Leica T Mirrorless Digital Camera) -->
+                  <span class="method-name">TC_014_ValidProductSearch</span>
+                  <span class="parameters">(Leica T Mirrorless Digital Camera)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_014_ValidProductSearch(Apple iCam)">
+                  </a> <!-- TC_014_ValidProductSearch(Apple iCam) -->
+                  <span class="method-name">TC_014_ValidProductSearch</span>
+                  <span class="parameters">(Apple iCam)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_014_ValidProductSearch(Nikon D5500 DSLR)">
+                  </a> <!-- TC_014_ValidProductSearch(Nikon D5500 DSLR) -->
+                  <span class="method-name">TC_014_ValidProductSearch</span>
+                  <span class="parameters">(Nikon D5500 DSLR)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_015_SearchWithNoResults">
+                  </a> <!-- TC_015_SearchWithNoResults -->
+                  <span class="method-name">TC_015_SearchWithNoResults</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_016_SearchWithPartialKeyword">
+                  </a> <!-- TC_016_SearchWithPartialKeyword -->
+                  <span class="method-name">TC_016_SearchWithPartialKeyword</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_017_SearchWithSpecialCharacters">
+                  </a> <!-- TC_017_SearchWithSpecialCharacters -->
+                  <span class="method-name">TC_017_SearchWithSpecialCharacters</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_018_SearchWithCategoryFilter">
+                  </a> <!-- TC_018_SearchWithCategoryFilter -->
+                  <span class="method-name">TC_018_SearchWithCategoryFilter</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NopCommerce_Automation_Suite-class-passed -->
+          <div class="suite-NopCommerce_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.nopcommerce.tests.RegistrationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_001_ValidRegistration">
+                  </a> <!-- TC_001_ValidRegistration -->
+                  <span class="method-name">TC_001_ValidRegistration</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_002_RegistrationWithInvalidEmail">
+                  </a> <!-- TC_002_RegistrationWithInvalidEmail -->
+                  <span class="method-name">TC_002_RegistrationWithInvalidEmail</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_003_DuplicateEmailRegistration">
+                  </a> <!-- TC_003_DuplicateEmailRegistration -->
+                  <span class="method-name">TC_003_DuplicateEmailRegistration</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_004_MandatoryFieldsValidation">
+                  </a> <!-- TC_004_MandatoryFieldsValidation -->
+                  <span class="method-name">TC_004_MandatoryFieldsValidation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_005_WeakPasswordValidation">
+                  </a> <!-- TC_005_WeakPasswordValidation -->
+                  <span class="method-name">TC_005_WeakPasswordValidation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_006_RegistrationWithoutNewsletter">
+                  </a> <!-- TC_006_RegistrationWithoutNewsletter -->
+                  <span class="method-name">TC_006_RegistrationWithoutNewsletter</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_007_PasswordMismatch">
+                  </a> <!-- TC_007_PasswordMismatch -->
+                  <span class="method-name">TC_007_PasswordMismatch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NopCommerce_Automation_Suite-class-passed -->
+          <div class="suite-NopCommerce_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.nopcommerce.tests.CheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_022_AddSingleItemToCart">
+                  </a> <!-- TC_022_AddSingleItemToCart -->
+                  <span class="method-name">TC_022_AddSingleItemToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_024_RemoveItemFromCart">
+                  </a> <!-- TC_024_RemoveItemFromCart -->
+                  <span class="method-name">TC_024_RemoveItemFromCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_025_CheckoutAsRegisteredUser">
+                  </a> <!-- TC_025_CheckoutAsRegisteredUser -->
+                  <span class="method-name">TC_025_CheckoutAsRegisteredUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_026_BillingAddressValidation">
+                  </a> <!-- TC_026_BillingAddressValidation -->
+                  <span class="method-name">TC_026_BillingAddressValidation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_027_ShippingMethodSelection">
+                  </a> <!-- TC_027_ShippingMethodSelection -->
+                  <span class="method-name">TC_027_ShippingMethodSelection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_028_CheckOrderInMyAccount">
+                  </a> <!-- TC_028_CheckOrderInMyAccount -->
+                  <span class="method-name">TC_028_CheckOrderInMyAccount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NopCommerce_Automation_Suite-class-passed -->
+          <div class="suite-NopCommerce_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.nopcommerce.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_008_ValidLogin">
+                  </a> <!-- TC_008_ValidLogin -->
+                  <span class="method-name">TC_008_ValidLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_009_LoginWithWrongPassword">
+                  </a> <!-- TC_009_LoginWithWrongPassword -->
+                  <span class="method-name">TC_009_LoginWithWrongPassword</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_010_LoginWithUnregisteredEmail">
+                  </a> <!-- TC_010_LoginWithUnregisteredEmail -->
+                  <span class="method-name">TC_010_LoginWithUnregisteredEmail</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_011_LoginWithInvalidCredentials">
+                  </a> <!-- TC_011_LoginWithInvalidCredentials -->
+                  <span class="method-name">TC_011_LoginWithInvalidCredentials</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_012_LoginWithBlankFields">
+                  </a> <!-- TC_012_LoginWithBlankFields -->
+                  <span class="method-name">TC_012_LoginWithBlankFields</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_013_LogoutFunctionality">
+                  </a> <!-- TC_013_LogoutFunctionality -->
+                  <span class="method-name">TC_013_LogoutFunctionality</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NopCommerce_Automation_Suite-class-passed -->
+          <div class="suite-NopCommerce_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.nopcommerce.tests.WishlistTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_019_AddProductsToWishlist">
+                  </a> <!-- TC_019_AddProductsToWishlist -->
+                  <span class="method-name">TC_019_AddProductsToWishlist</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_020_RemoveProductFromWishlist">
+                  </a> <!-- TC_020_RemoveProductFromWishlist -->
+                  <span class="method-name">TC_020_RemoveProductFromWishlist</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_021_MoveWishlistItemToCart">
+                  </a> <!-- TC_021_MoveWishlistItemToCart -->
+                  <span class="method-name">TC_021_MoveWishlistItemToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NopCommerce_Automation_Suite-class-passed -->
+        </div> <!-- panel NopCommerce_Automation_Suite -->
+        <div panel-name="test-xml-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;NopCommerce Automation Suite&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Registration Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.nopcommerce.tests.RegistrationTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Registration Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Login Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.nopcommerce.tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Login Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Search Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.nopcommerce.tests.SearchTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Search Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Wishlist Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.nopcommerce.tests.WishlistTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Wishlist Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Checkout Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.nopcommerce.tests.CheckoutTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Checkout Tests --&gt;
+&lt;/suite&gt; &lt;!-- NopCommerce Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for NopCommerce Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Registration Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Login Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Search Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Wishlist Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Checkout Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for NopCommerce Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for NopCommerce Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_NopCommerce_Automation_Suite');
+function tableData_NopCommerce_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(30);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'TC_019_AddProductsToWishlist')
+data.setCell(0, 2, 'com.nopcommerce.tests.WishlistTest')
+data.setCell(0, 3, 114602);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'TC_025_CheckoutAsRegisteredUser')
+data.setCell(1, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(1, 3, 37100);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'TC_027_ShippingMethodSelection')
+data.setCell(2, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(2, 3, 32699);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'TC_026_BillingAddressValidation')
+data.setCell(3, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(3, 3, 19816);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'TC_023_UpdateQuantityInCart')
+data.setCell(4, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(4, 3, 17553);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'TC_024_RemoveItemFromCart')
+data.setCell(5, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(5, 3, 14991);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'TC_022_AddSingleItemToCart')
+data.setCell(6, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(6, 3, 12917);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'TC_003_DuplicateEmailRegistration')
+data.setCell(7, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(7, 3, 11291);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'TC_020_RemoveProductFromWishlist')
+data.setCell(8, 2, 'com.nopcommerce.tests.WishlistTest')
+data.setCell(8, 3, 9483);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'TC_001_ValidRegistration')
+data.setCell(9, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(9, 3, 7126);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'TC_021_MoveWishlistItemToCart')
+data.setCell(10, 2, 'com.nopcommerce.tests.WishlistTest')
+data.setCell(10, 3, 7084);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'TC_013_LogoutFunctionality')
+data.setCell(11, 2, 'com.nopcommerce.tests.LoginTest')
+data.setCell(11, 3, 6649);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'TC_006_RegistrationWithoutNewsletter')
+data.setCell(12, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(12, 3, 6100);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'TC_018_SearchWithCategoryFilter')
+data.setCell(13, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(13, 3, 4686);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'TC_014_ValidProductSearch')
+data.setCell(14, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(14, 3, 4403);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'TC_028_CheckOrderInMyAccount')
+data.setCell(15, 2, 'com.nopcommerce.tests.CheckoutTest')
+data.setCell(15, 3, 4349);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'TC_005_WeakPasswordValidation')
+data.setCell(16, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(16, 3, 4209);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'TC_008_ValidLogin')
+data.setCell(17, 2, 'com.nopcommerce.tests.LoginTest')
+data.setCell(17, 3, 4105);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'TC_014_ValidProductSearch')
+data.setCell(18, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(18, 3, 4087);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'TC_007_PasswordMismatch')
+data.setCell(19, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(19, 3, 4029);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'TC_014_ValidProductSearch')
+data.setCell(20, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(20, 3, 3956);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'TC_017_SearchWithSpecialCharacters')
+data.setCell(21, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(21, 3, 3928);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'TC_016_SearchWithPartialKeyword')
+data.setCell(22, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(22, 3, 3690);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'TC_015_SearchWithNoResults')
+data.setCell(23, 2, 'com.nopcommerce.tests.SearchTest')
+data.setCell(23, 3, 3603);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'TC_010_LoginWithUnregisteredEmail')
+data.setCell(24, 2, 'com.nopcommerce.tests.LoginTest')
+data.setCell(24, 3, 2699);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'TC_002_RegistrationWithInvalidEmail')
+data.setCell(25, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(25, 3, 2668);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'TC_009_LoginWithWrongPassword')
+data.setCell(26, 2, 'com.nopcommerce.tests.LoginTest')
+data.setCell(26, 3, 2524);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'TC_011_LoginWithInvalidCredentials')
+data.setCell(27, 2, 'com.nopcommerce.tests.LoginTest')
+data.setCell(27, 3, 2418);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'TC_012_LoginWithBlankFields')
+data.setCell(28, 2, 'com.nopcommerce.tests.LoginTest')
+data.setCell(28, 3, 1965);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'TC_004_MandatoryFieldsValidation')
+data.setCell(29, 2, 'com.nopcommerce.tests.RegistrationTest')
+data.setCell(29, 3, 1200);
+window.suiteTableData['NopCommerce_Automation_Suite']= { tableData: data, tableDiv: 'times-div-NopCommerce_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 5 minutes</span>
+              <div id="times-div-NopCommerce_Automation_Suite">
+              </div> <!-- times-div-NopCommerce_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for NopCommerce Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-NopCommerce_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.nopcommerce.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">initExtentReports</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.nopcommerce.tests.RegistrationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launchBrowser</span>
+                <span class="method-start">1076 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">TC_001_ValidRegistration</span>
+                <span class="method-start">19621 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_001_ValidRegistration status=SUCCESS method=RegistrationTest.TC_001_ValidRegistr...)</span>
+                <span class="method-start">26794 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_002_RegistrationWithInvalidEmail</span>
+                <span class="method-start">27689 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_002_RegistrationWithInvalidEmail status=SUCCESS method=RegistrationTest.TC_002_R...)</span>
+                <span class="method-start">30366 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_003_DuplicateEmailRegistration</span>
+                <span class="method-start">30608 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_003_DuplicateEmailRegistration status=SUCCESS method=RegistrationTest.TC_003_Dup...)</span>
+                <span class="method-start">41904 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_004_MandatoryFieldsValidation</span>
+                <span class="method-start">42179 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_004_MandatoryFieldsValidation status=SUCCESS method=RegistrationTest.TC_004_Mand...)</span>
+                <span class="method-start">43395 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_005_WeakPasswordValidation</span>
+                <span class="method-start">43617 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_005_WeakPasswordValidation status=SUCCESS method=RegistrationTest.TC_005_WeakPas...)</span>
+                <span class="method-start">47846 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_006_RegistrationWithoutNewsletter</span>
+                <span class="method-start">48027 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_006_RegistrationWithoutNewsletter status=SUCCESS method=RegistrationTest.TC_006_...)</span>
+                <span class="method-start">54136 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_007_PasswordMismatch</span>
+                <span class="method-start">54691 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_007_PasswordMismatch status=SUCCESS method=RegistrationTest.TC_007_PasswordMisma...)</span>
+                <span class="method-start">58729 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">58928 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.nopcommerce.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launchBrowser</span>
+                <span class="method-start">68050 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">TC_008_ValidLogin</span>
+                <span class="method-start">82953 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_008_ValidLogin status=SUCCESS method=LoginTest.TC_008_ValidLogin()[pri:1, instan...)</span>
+                <span class="method-start">87062 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_009_LoginWithWrongPassword</span>
+                <span class="method-start">87683 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_009_LoginWithWrongPassword status=SUCCESS method=LoginTest.TC_009_LoginWithWrong...)</span>
+                <span class="method-start">90213 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_010_LoginWithUnregisteredEmail</span>
+                <span class="method-start">90501 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_010_LoginWithUnregisteredEmail status=SUCCESS method=LoginTest.TC_010_LoginWithU...)</span>
+                <span class="method-start">93208 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_011_LoginWithInvalidCredentials</span>
+                <span class="method-start">93456 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_011_LoginWithInvalidCredentials status=SUCCESS method=LoginTest.TC_011_LoginWith...)</span>
+                <span class="method-start">95874 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_012_LoginWithBlankFields</span>
+                <span class="method-start">96089 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_012_LoginWithBlankFields status=SUCCESS method=LoginTest.TC_012_LoginWithBlankFi...)</span>
+                <span class="method-start">98064 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_013_LogoutFunctionality</span>
+                <span class="method-start">98399 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_013_LogoutFunctionality status=SUCCESS method=LoginTest.TC_013_LogoutFunctionali...)</span>
+                <span class="method-start">105057 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">105581 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.nopcommerce.tests.SearchTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launchBrowser</span>
+                <span class="method-start">114707 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">TC_014_ValidProductSearch(Apple iCam)</span>
+                <span class="method-start">119376 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_014_ValidProductSearch status=SUCCESS method=SearchTest.TC_014_ValidProductSearc...)</span>
+                <span class="method-start">123791 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_014_ValidProductSearch(Leica T Mirrorless Digital Camera)</span>
+                <span class="method-start">124140 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_014_ValidProductSearch status=SUCCESS method=SearchTest.TC_014_ValidProductSearc...)</span>
+                <span class="method-start">128237 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_014_ValidProductSearch(Nikon D5500 DSLR)</span>
+                <span class="method-start">128499 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_014_ValidProductSearch status=SUCCESS method=SearchTest.TC_014_ValidProductSearc...)</span>
+                <span class="method-start">132487 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_015_SearchWithNoResults</span>
+                <span class="method-start">132889 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_015_SearchWithNoResults status=SUCCESS method=SearchTest.TC_015_SearchWithNoResu...)</span>
+                <span class="method-start">136496 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_016_SearchWithPartialKeyword</span>
+                <span class="method-start">136692 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_016_SearchWithPartialKeyword status=SUCCESS method=SearchTest.TC_016_SearchWithP...)</span>
+                <span class="method-start">140395 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_017_SearchWithSpecialCharacters</span>
+                <span class="method-start">140633 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_017_SearchWithSpecialCharacters status=SUCCESS method=SearchTest.TC_017_SearchWi...)</span>
+                <span class="method-start">144570 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_018_SearchWithCategoryFilter</span>
+                <span class="method-start">144798 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_018_SearchWithCategoryFilter status=SUCCESS method=SearchTest.TC_018_SearchWithC...)</span>
+                <span class="method-start">149484 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">149774 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.nopcommerce.tests.WishlistTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launchBrowser</span>
+                <span class="method-start">158254 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">TC_019_AddProductsToWishlist</span>
+                <span class="method-start">169448 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_019_AddProductsToWishlist status=SUCCESS method=WishlistTest.TC_019_AddProductsT...)</span>
+                <span class="method-start">284056 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_020_RemoveProductFromWishlist</span>
+                <span class="method-start">284452 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_020_RemoveProductFromWishlist status=SUCCESS method=WishlistTest.TC_020_RemovePr...)</span>
+                <span class="method-start">293951 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC_021_MoveWishlistItemToCart</span>
+                <span class="method-start">294284 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_021_MoveWishlistItemToCart status=SUCCESS method=WishlistTest.TC_021_MoveWishlis...)</span>
+                <span class="method-start">301374 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">301601 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.nopcommerce.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launchBrowser</span>
+                <span class="method-start">312145 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">324095 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_022_AddSingleItemToCart</span>
+                <span class="method-start">324107 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_022_AddSingleItemToCart status=SUCCESS method=CheckoutTest.TC_022_AddSingleItemT...)</span>
+                <span class="method-start">337025 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">337543 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC_023_UpdateQuantityInCart</span>
+                <span class="method-start">337569 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_023_UpdateQuantityInCart status=FAILURE method=CheckoutTest.TC_023_UpdateQuantit...)</span>
+                <span class="method-start">355126 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">355449 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_024_RemoveItemFromCart</span>
+                <span class="method-start">355460 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_024_RemoveItemFromCart status=SUCCESS method=CheckoutTest.TC_024_RemoveItemFromC...)</span>
+                <span class="method-start">370455 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">370736 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_025_CheckoutAsRegisteredUser</span>
+                <span class="method-start">370741 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_025_CheckoutAsRegisteredUser status=SUCCESS method=CheckoutTest.TC_025_CheckoutA...)</span>
+                <span class="method-start">407841 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">408063 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_026_BillingAddressValidation</span>
+                <span class="method-start">408069 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_026_BillingAddressValidation status=SUCCESS method=CheckoutTest.TC_026_BillingAd...)</span>
+                <span class="method-start">427886 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">428187 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_027_ShippingMethodSelection</span>
+                <span class="method-start">428195 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_027_ShippingMethodSelection status=SUCCESS method=CheckoutTest.TC_027_ShippingMe...)</span>
+                <span class="method-start">460894 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">dismissAnyOpenAlert</span>
+                <span class="method-start">461111 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_028_CheckOrderInMyAccount</span>
+                <span class="method-start">461122 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResultScreenshot([TestResult name=TC_028_CheckOrderInMyAccount status=SUCCESS method=CheckoutTest.TC_028_CheckOrderIn...)</span>
+                <span class="method-start">465473 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">465717 ms</span>
+              </div> <!-- configuration-class after -->
+              <div class="configuration-suite after">
+                <span class="method-name">flushExtentReports</span>
+                <span class="method-start">475666 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+</html>

@@ -1,0 +1,2571 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>NopCommerce Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Functional Test Results</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Mar 27, 2026 12:39:52 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_001 - Valid Registration</p>
+            <p class="text-sm">
+              <span>12:40:02 pm</span> / <span>00:00:08:312</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_001 - Valid Registration</h5>
+<span class='badge badge-success'>03.27.2026 12:40:02 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:10 pm</span>
+<span class='badge badge-default'>00:00:08:312</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user can register with valid details</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:02 pm</td>
+        <td>
+          Navigating to registration page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:03 pm</td>
+        <td>
+          Filling registration form with Name: John, Email: testuser_1774595403037@test.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:06 pm</td>
+        <td>
+          Clicking Register button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:07 pm</td>
+        <td>
+          Verifying success message
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:07 pm</td>
+        <td>
+          Registration completed successfully
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:10 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_001_ValidRegistration_20260327_124009.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_001_ValidRegistration_20260327_124009.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_002 - Registration with Invalid Email</p>
+            <p class="text-sm">
+              <span>12:40:10 pm</span> / <span>00:00:03:080</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_002 - Registration with Invalid Email</h5>
+<span class='badge badge-success'>03.27.2026 12:40:10 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:13 pm</span>
+<span class='badge badge-default'>00:00:03:080</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error for invalid email format</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:10 pm</td>
+        <td>
+          Entering invalid email format
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:13 pm</td>
+        <td>
+          Checking for validation errors
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:13 pm</td>
+        <td>
+          Invalid email validation displayed: [Please enter a valid email address.]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:13 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_002_RegistrationWithInvalidEmail_20260327_124013.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_002_RegistrationWithInvalidEmail_20260327_124013.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_003 - Duplicate Email Registration</p>
+            <p class="text-sm">
+              <span>12:40:13 pm</span> / <span>00:00:12:375</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_003 - Duplicate Email Registration</h5>
+<span class='badge badge-success'>03.27.2026 12:40:13 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:25 pm</span>
+<span class='badge badge-default'>00:00:12:375</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error when registering with an already-used email</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:14 pm</td>
+        <td>
+          Registering user with email: duplicate_1774595414233@test.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:22 pm</td>
+        <td>
+          Re-registering with the same email: duplicate_1774595414233@test.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:25 pm</td>
+        <td>
+          Verifying duplicate email error message
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:25 pm</td>
+        <td>
+          Duplicate email error correctly displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:25 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_003_DuplicateEmailRegistration_20260327_124025.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_003_DuplicateEmailRegistration_20260327_124025.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_004 - Mandatory Fields Validation</p>
+            <p class="text-sm">
+              <span>12:40:25 pm</span> / <span>00:00:01:173</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_004 - Mandatory Fields Validation</h5>
+<span class='badge badge-success'>03.27.2026 12:40:25 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:27 pm</span>
+<span class='badge badge-default'>00:00:01:173</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify errors when submitting blank registration form</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:26 pm</td>
+        <td>
+          Clicking Register with all fields empty
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:26 pm</td>
+        <td>
+          Validation errors found: 4
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:26 pm</td>
+        <td>
+          Mandatory field errors displayed: [First name is required., Last name is required., Email is required., Password is required.]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:27 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_004_MandatoryFieldsValidation_20260327_124026.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_004_MandatoryFieldsValidation_20260327_124026.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_005 - Weak Password Validation</p>
+            <p class="text-sm">
+              <span>12:40:27 pm</span> / <span>00:00:04:221</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_005 - Weak Password Validation</h5>
+<span class='badge badge-success'>03.27.2026 12:40:27 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:31 pm</span>
+<span class='badge badge-default'>00:00:04:221</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error when password doesn't meet complexity requirements</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:27 pm</td>
+        <td>
+          Entering weak password: pass
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:31 pm</td>
+        <td>
+          Checking for weak password message
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:31 pm</td>
+        <td>
+          Weak password warning correctly shown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:31 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_005_WeakPasswordValidation_20260327_124031.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_005_WeakPasswordValidation_20260327_124031.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_006 - Registration Without Newsletter</p>
+            <p class="text-sm">
+              <span>12:40:31 pm</span> / <span>00:00:08:912</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_006 - Registration Without Newsletter</h5>
+<span class='badge badge-success'>03.27.2026 12:40:31 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:40 pm</span>
+<span class='badge badge-default'>00:00:08:912</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user can register without selecting newsletter</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:34 pm</td>
+        <td>
+          Filling form and unchecking newsletter
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:38 pm</td>
+        <td>
+          Registered successfully without newsletter
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:40 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_006_RegistrationWithoutNewsletter_20260327_124039.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_006_RegistrationWithoutNewsletter_20260327_124039.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_007 - Password Mismatch</p>
+            <p class="text-sm">
+              <span>12:40:40 pm</span> / <span>00:00:03:646</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_007 - Password Mismatch</h5>
+<span class='badge badge-success'>03.27.2026 12:40:40 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:40:43 pm</span>
+<span class='badge badge-default'>00:00:03:646</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error when password and confirm password don't match</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:40:40 pm</td>
+        <td>
+          Entering mismatched passwords
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:43 pm</td>
+        <td>
+          Password mismatch error correctly displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:40:43 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_007_PasswordMismatch_20260327_124043.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_007_PasswordMismatch_20260327_124043.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_008 - Valid Login</p>
+            <p class="text-sm">
+              <span>12:41:02 pm</span> / <span>00:00:05:328</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_008 - Valid Login</h5>
+<span class='badge badge-success'>03.27.2026 12:41:02 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:07 pm</span>
+<span class='badge badge-default'>00:00:05:328</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user can log in with correct credentials</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:03 pm</td>
+        <td>
+          Logging in with email: logintest_1774595455120@test.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:06 pm</td>
+        <td>
+          Verifying My Account link is visible
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:06 pm</td>
+        <td>
+          Login successful — My Account visible
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:07 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_008_ValidLogin_20260327_124107.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_008_ValidLogin_20260327_124107.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_009 - Login with Wrong Password</p>
+            <p class="text-sm">
+              <span>12:41:07 pm</span> / <span>00:00:02:957</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_009 - Login with Wrong Password</h5>
+<span class='badge badge-success'>03.27.2026 12:41:07 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:10 pm</span>
+<span class='badge badge-default'>00:00:02:957</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error message for incorrect password</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:08 pm</td>
+        <td>
+          Logging in with correct email and wrong password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:10 pm</td>
+        <td>
+          Error message received: Login was unsuccessful. Please correct the errors and try again.
+The credentials provided are incorrect
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:10 pm</td>
+        <td>
+          Wrong password error correctly displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:10 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_009_LoginWithWrongPassword_20260327_124110.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_009_LoginWithWrongPassword_20260327_124110.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_010 - Login with Unregistered Email</p>
+            <p class="text-sm">
+              <span>12:41:10 pm</span> / <span>00:00:03:108</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_010 - Login with Unregistered Email</h5>
+<span class='badge badge-success'>03.27.2026 12:41:10 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:14 pm</span>
+<span class='badge badge-default'>00:00:03:108</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error when logging in with a non-existent email</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:11 pm</td>
+        <td>
+          Attempting login with unregistered email: nobody_1774595471689@fake.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:13 pm</td>
+        <td>
+          Error message: Login was unsuccessful. Please correct the errors and try again.
+No customer account found
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:13 pm</td>
+        <td>
+          Unregistered email error correctly displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:14 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_010_LoginWithUnregisteredEmail_20260327_124113.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_010_LoginWithUnregisteredEmail_20260327_124113.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_011 - Login with Invalid Credentials</p>
+            <p class="text-sm">
+              <span>12:41:14 pm</span> / <span>00:00:03:168</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_011 - Login with Invalid Credentials</h5>
+<span class='badge badge-success'>03.27.2026 12:41:14 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:17 pm</span>
+<span class='badge badge-default'>00:00:03:168</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify error for both invalid email and password</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:14 pm</td>
+        <td>
+          Entering invalid email and invalid password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:16 pm</td>
+        <td>
+          Invalid credentials error displayed: Login was unsuccessful. Please correct the errors and try again.
+No customer account found
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:17 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_011_LoginWithInvalidCredentials_20260327_124116.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_011_LoginWithInvalidCredentials_20260327_124116.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_012 - Login with Blank Fields</p>
+            <p class="text-sm">
+              <span>12:41:17 pm</span> / <span>00:00:02:207</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_012 - Login with Blank Fields</h5>
+<span class='badge badge-success'>03.27.2026 12:41:17 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:19 pm</span>
+<span class='badge badge-default'>00:00:02:207</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify validation when email and password are left empty</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:17 pm</td>
+        <td>
+          Clicking Login with empty fields
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:19 pm</td>
+        <td>
+          Mandatory errors found: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:19 pm</td>
+        <td>
+          Blank field validation errors displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:19 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_012_LoginWithBlankFields_20260327_124119.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_012_LoginWithBlankFields_20260327_124119.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_013 - Logout Functionality</p>
+            <p class="text-sm">
+              <span>12:41:19 pm</span> / <span>00:00:08:140</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_013 - Logout Functionality</h5>
+<span class='badge badge-success'>03.27.2026 12:41:19 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:27 pm</span>
+<span class='badge badge-default'>00:00:08:140</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user is logged out and redirected correctly</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:20 pm</td>
+        <td>
+          Logging in to test logout
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:23 pm</td>
+        <td>
+          Clicking Logout
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:26 pm</td>
+        <td>
+          Verifying user is logged out — Login link should reappear
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:27 pm</td>
+        <td>
+          Logout successful — redirected to homepage
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:27 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_013_LogoutFunctionality_20260327_124127.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_013_LogoutFunctionality_20260327_124127.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_014 - Valid Search: Apple iCam</p>
+            <p class="text-sm">
+              <span>12:41:39 pm</span> / <span>00:00:04:454</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_014 - Valid Search: Apple iCam</h5>
+<span class='badge badge-success'>03.27.2026 12:41:39 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:44 pm</span>
+<span class='badge badge-default'>00:00:04:454</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify search returns results for: Apple iCam</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:40 pm</td>
+        <td>
+          Searching for: Apple iCam
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:44 pm</td>
+        <td>
+          Results found: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:44 pm</td>
+        <td>
+          Products found: [Apple iCam]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:44 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_014_ValidProductSearch_20260327_124144.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_014_ValidProductSearch_20260327_124144.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_014 - Valid Search: Leica T Mirrorless Digital Camera</p>
+            <p class="text-sm">
+              <span>12:41:44 pm</span> / <span>00:00:04:858</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_014 - Valid Search: Leica T Mirrorless Digital Camera</h5>
+<span class='badge badge-success'>03.27.2026 12:41:44 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:49 pm</span>
+<span class='badge badge-default'>00:00:04:858</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify search returns results for: Leica T Mirrorless Digital Camera</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:45 pm</td>
+        <td>
+          Searching for: Leica T Mirrorless Digital Camera
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:48 pm</td>
+        <td>
+          Results found: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:48 pm</td>
+        <td>
+          Products found: [Leica T Mirrorless Digital Camera]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:49 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_014_ValidProductSearch_20260327_124148.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_014_ValidProductSearch_20260327_124148.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="16"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_014 - Valid Search: Nikon D5500 DSLR</p>
+            <p class="text-sm">
+              <span>12:41:49 pm</span> / <span>00:00:05:332</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_014 - Valid Search: Nikon D5500 DSLR</h5>
+<span class='badge badge-success'>03.27.2026 12:41:49 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:54 pm</span>
+<span class='badge badge-default'>00:00:05:332</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify search returns results for: Nikon D5500 DSLR</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:50 pm</td>
+        <td>
+          Searching for: Nikon D5500 DSLR
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:54 pm</td>
+        <td>
+          Results found: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:54 pm</td>
+        <td>
+          Products found: [Nikon D5500 DSLR]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:54 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_014_ValidProductSearch_20260327_124154.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_014_ValidProductSearch_20260327_124154.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_015 - Search with No Results</p>
+            <p class="text-sm">
+              <span>12:41:54 pm</span> / <span>00:00:03:657</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_015 - Search with No Results</h5>
+<span class='badge badge-success'>03.27.2026 12:41:54 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:41:58 pm</span>
+<span class='badge badge-default'>00:00:03:657</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify 'no results' message for invalid keyword</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:55 pm</td>
+        <td>
+          Searching for invalid keyword: xyznonexistentproduct12345
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:57 pm</td>
+        <td>
+          Checking for 'No products found' message
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:58 pm</td>
+        <td>
+          No-results message correctly displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:41:58 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_015_SearchWithNoResults_20260327_124158.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_015_SearchWithNoResults_20260327_124158.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_016 - Search with Partial Keyword</p>
+            <p class="text-sm">
+              <span>12:41:58 pm</span> / <span>00:00:04:128</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_016 - Search with Partial Keyword</h5>
+<span class='badge badge-success'>03.27.2026 12:41:58 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:42:02 pm</span>
+<span class='badge badge-default'>00:00:04:128</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify partial keywords return relevant results</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:41:59 pm</td>
+        <td>
+          Searching with partial keyword: Mac
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:01 pm</td>
+        <td>
+          Results for partial keyword: [Apple MacBook Pro]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:02 pm</td>
+        <td>
+          Partial keyword returned 1 result(s)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:02 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_016_SearchWithPartialKeyword_20260327_124202.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_016_SearchWithPartialKeyword_20260327_124202.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_017 - Search with Special Characters</p>
+            <p class="text-sm">
+              <span>12:42:02 pm</span> / <span>00:00:04:272</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_017 - Search with Special Characters</h5>
+<span class='badge badge-success'>03.27.2026 12:42:02 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:42:06 pm</span>
+<span class='badge badge-default'>00:00:04:272</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify system handles special characters without errors</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:03 pm</td>
+        <td>
+          Searching with special characters: $%^&*()
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:06 pm</td>
+        <td>
+          Page handled special characters without crashing
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:06 pm</td>
+        <td>
+          Special characters handled correctly
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:06 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_017_SearchWithSpecialCharacters_20260327_124206.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_017_SearchWithSpecialCharacters_20260327_124206.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_018 - Search with Category Filter</p>
+            <p class="text-sm">
+              <span>12:42:06 pm</span> / <span>00:00:04:911</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_018 - Search with Category Filter</h5>
+<span class='badge badge-success'>03.27.2026 12:42:06 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:42:11 pm</span>
+<span class='badge badge-default'>00:00:04:911</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify filtered search narrows results</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:08 pm</td>
+        <td>
+          Searching 'computer' via homepage search bar
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:11 pm</td>
+        <td>
+          Results for 'computer': 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:11 pm</td>
+        <td>
+          Category/keyword search completed — 1 result(s)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:11 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_018_SearchWithCategoryFilter_20260327_124211.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_018_SearchWithCategoryFilter_20260327_124211.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_028 - Add Products to Wishlist</p>
+            <p class="text-sm">
+              <span>12:42:28 pm</span> / <span>00:02:14:706</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_028 - Add Products to Wishlist</h5>
+<span class='badge badge-success'>03.27.2026 12:42:28 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:44:42 pm</span>
+<span class='badge badge-default'>00:02:14:706</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Add multiple products from ProductData.xlsx to wishlist</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:28 pm</td>
+        <td>
+          Total products to add: 13
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:28 pm</td>
+        <td>
+          Searching for product: Apple iCam
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:31 pm</td>
+        <td>
+          Opening product: Apple iCam
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:36 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:38 pm</td>
+        <td>
+          Successfully added to wishlist: Apple iCam
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:39 pm</td>
+        <td>
+          Searching for product: Leica T Mirrorless Digital Camera
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:43 pm</td>
+        <td>
+          Opening product: Leica T Mirrorless Digital Camera
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:45 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:47 pm</td>
+        <td>
+          Successfully added to wishlist: Leica T Mirrorless Digital Camera
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:48 pm</td>
+        <td>
+          Searching for product: Nikon D5500 DSLR
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:52 pm</td>
+        <td>
+          Opening product: Nikon D5500 DSLR
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:54 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:42:56 pm</td>
+        <td>
+          Successfully added to wishlist: Nikon D5500 DSLR
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:42:57 pm</td>
+        <td>
+          Searching for product: Apple iPhone 16 128GB
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:01 pm</td>
+        <td>
+          Opening product: Apple iPhone 16 128GB
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:03 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:43:05 pm</td>
+        <td>
+          Successfully added to wishlist: Apple iPhone 16 128GB
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:06 pm</td>
+        <td>
+          Searching for product: HTC One Mini Blue
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:09 pm</td>
+        <td>
+          Opening product: HTC One Mini Blue
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:13 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:43:15 pm</td>
+        <td>
+          Successfully added to wishlist: HTC One Mini Blue
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:15 pm</td>
+        <td>
+          Searching for product: Nokia Lumia 1020
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:19 pm</td>
+        <td>
+          Opening product: Nokia Lumia 1020
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:22 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:43:24 pm</td>
+        <td>
+          Successfully added to wishlist: Nokia Lumia 1020
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:25 pm</td>
+        <td>
+          Searching for product: Samsung Galaxy S24 256GB
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:28 pm</td>
+        <td>
+          Opening product: Samsung Galaxy S24 256GB
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:31 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:43:33 pm</td>
+        <td>
+          Successfully added to wishlist: Samsung Galaxy S24 256GB
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:33 pm</td>
+        <td>
+          Searching for product: If You Wait (donation)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:37 pm</td>
+        <td>
+          Opening product: If You Wait (donation)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:39 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:43:41 pm</td>
+        <td>
+          Successfully added to wishlist: If You Wait (donation)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:42 pm</td>
+        <td>
+          Searching for product: Night Visions
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:46 pm</td>
+        <td>
+          Opening product: Night Visions
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:49 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:43:51 pm</td>
+        <td>
+          Successfully added to wishlist: Night Visions
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:52 pm</td>
+        <td>
+          Searching for product: Science & Faith
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:56 pm</td>
+        <td>
+          Opening product: Science & Faith
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:43:58 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:01 pm</td>
+        <td>
+          Successfully added to wishlist: Science & Faith
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:01 pm</td>
+        <td>
+          Searching for product: Beats Pill Wireless Speaker
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:05 pm</td>
+        <td>
+          Opening product: Beats Pill Wireless Speaker
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:07 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:09 pm</td>
+        <td>
+          Successfully added to wishlist: Beats Pill Wireless Speaker
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:10 pm</td>
+        <td>
+          Searching for product: Universal 7-8 Inch Tablet Cover
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:14 pm</td>
+        <td>
+          Opening product: Universal 7-8 Inch Tablet Cover
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:16 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:18 pm</td>
+        <td>
+          Successfully added to wishlist: Universal 7-8 Inch Tablet Cover
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:19 pm</td>
+        <td>
+          Searching for product: Portable Sound Speakers
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:24 pm</td>
+        <td>
+          Opening product: Portable Sound Speakers
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:29 pm</td>
+        <td>
+          Adding to wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:41 pm</td>
+        <td>
+          Successfully added to wishlist: Portable Sound Speakers
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:42 pm</td>
+        <td>
+          Total products added to wishlist: 13 / 13
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:42 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_028_AddProductsToWishlist_20260327_124442.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_028_AddProductsToWishlist_20260327_124442.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_029 - Remove Product from Wishlist</p>
+            <p class="text-sm">
+              <span>12:44:42 pm</span> / <span>00:00:09:835</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_029 - Remove Product from Wishlist</h5>
+<span class='badge badge-success'>03.27.2026 12:44:42 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:44:52 pm</span>
+<span class='badge badge-default'>00:00:09:835</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user can remove an item from wishlist</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:46 pm</td>
+        <td>
+          Wishlist items before removal: 13
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:46 pm</td>
+        <td>
+          Removing first item from wishlist
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:52 pm</td>
+        <td>
+          Wishlist items after removal: 12
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:52 pm</td>
+        <td>
+          Item removed successfully — count went from 13 to 12
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:52 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_029_RemoveProductFromWishlist_20260327_124452.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_029_RemoveProductFromWishlist_20260327_124452.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_030 - Move Wishlist Item to Cart</p>
+            <p class="text-sm">
+              <span>12:44:52 pm</span> / <span>00:00:07:517</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_030 - Move Wishlist Item to Cart</h5>
+<span class='badge badge-success'>03.27.2026 12:44:52 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:45:00 pm</span>
+<span class='badge badge-default'>00:00:07:517</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify wishlist item can be transferred to shopping cart</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:56 pm</td>
+        <td>
+          Wishlist items: [Leica T Mirrorless Digital Camera, Nikon D5500 DSLR - Black, Apple iPhone 16 128GB, HTC One Mini Blue, Nokia Lumia 1020, Samsung Galaxy S24 256GB, If You Wait (donation), Night Visions, Science & Faith, Beats Pill Wireless Speaker, Universal 7-8 Inch Tablet Cover, Portable Sound Speakers]
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:56 pm</td>
+        <td>
+          Moving first item to cart
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:44:59 pm</td>
+        <td>
+          Current URL after move: https://demo.nopcommerce.com/cart
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:44:59 pm</td>
+        <td>
+          Wishlist item successfully moved to cart
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:45:00 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_030_MoveWishlistItemToCart_20260327_124459.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_030_MoveWishlistItemToCart_20260327_124459.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_020 - Add Single Item to Cart</p>
+            <p class="text-sm">
+              <span>12:45:19 pm</span> / <span>00:00:14:479</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_020 - Add Single Item to Cart</h5>
+<span class='badge badge-success'>03.27.2026 12:45:19 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:45:33 pm</span>
+<span class='badge badge-default'>00:00:14:479</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user can add a product to the cart</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:45:19 pm</td>
+        <td>
+          Searching and adding a product to cart
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:45:33 pm</td>
+        <td>
+          Verifying cart has items
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:45:33 pm</td>
+        <td>
+          Product added to cart successfully
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:45:33 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_020_AddSingleItemToCart_20260327_124533.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_020_AddSingleItemToCart_20260327_124533.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="25"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_023 - Update Quantity in Cart</p>
+            <p class="text-sm">
+              <span>12:45:33 pm</span> / <span>00:00:17:658</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_023 - Update Quantity in Cart</h5>
+<span class='badge badge-success'>03.27.2026 12:45:33 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:45:51 pm</span>
+<span class='badge badge-default'>00:00:17:658</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify cart updates correctly when quantity is changed</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:45:36 pm</td>
+        <td>
+          Updating quantity to 3
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:45:51 pm</td>
+        <td>
+          Test FAILED: Expected condition failed: waiting for visibility of element located by By.cssSelector: input[id^='product_enteredQuantity_'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.76, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\2457211\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54040}, goog:processID: 5244, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54040/devtoo..., se:cdpVersion: 145.0.7632.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1d883807c279e8c1d6df5871c76aa964
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_023_UpdateQuantityInCart_20260327_124551.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_023_UpdateQuantityInCart_20260327_124551.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_022 - Remove Item from Cart</p>
+            <p class="text-sm">
+              <span>12:45:51 pm</span> / <span>00:00:16:701</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_022 - Remove Item from Cart</h5>
+<span class='badge badge-success'>03.27.2026 12:45:51 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:46:08 pm</span>
+<span class='badge badge-default'>00:00:16:701</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify user can remove items from the cart</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:04 pm</td>
+        <td>
+          Removing first item from cart
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:08 pm</td>
+        <td>
+          Checking cart state after removal
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:46:08 pm</td>
+        <td>
+          Item removed from cart
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:46:08 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_022_RemoveItemFromCart_20260327_124608.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_022_RemoveItemFromCart_20260327_124608.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="27"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_032 - Checkout as Registered User</p>
+            <p class="text-sm">
+              <span>12:46:08 pm</span> / <span>00:00:41:517</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_032 - Checkout as Registered User</h5>
+<span class='badge badge-success'>03.27.2026 12:46:08 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:46:49 pm</span>
+<span class='badge badge-default'>00:00:41:517</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify registered user can complete full checkout</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:08 pm</td>
+        <td>
+          Adding product to cart for checkout
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:23 pm</td>
+        <td>
+          Accepting terms and proceeding to checkout
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:28 pm</td>
+        <td>
+          Filling billing address from Excel data
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:35 pm</td>
+        <td>
+          Completing all checkout steps
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:46:48 pm</td>
+        <td>
+          Verifying order success message
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:46:49 pm</td>
+        <td>
+          Order placed successfully! Order Number: ORDER NUMBER: 33
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:46:49 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_032_CheckoutAsRegisteredUser_20260327_124649.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_032_CheckoutAsRegisteredUser_20260327_124649.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_033 - Billing Address Validation</p>
+            <p class="text-sm">
+              <span>12:46:49 pm</span> / <span>00:00:21:652</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_033 - Billing Address Validation</h5>
+<span class='badge badge-success'>03.27.2026 12:46:49 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:47:11 pm</span>
+<span class='badge badge-default'>00:00:21:652</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify validation errors for invalid billing details</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:47:07 pm</td>
+        <td>
+          Clicking continue with empty billing form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:47:11 pm</td>
+        <td>
+          No alert — checking page-level validation instead
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:47:11 pm</td>
+        <td>
+          Billing validation prevents advancement with empty fields
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:47:11 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_033_BillingAddressValidation_20260327_124711.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_033_BillingAddressValidation_20260327_124711.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="29"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_040 - Check Order in My Account</p>
+            <p class="text-sm">
+              <span>12:47:11 pm</span> / <span>00:00:04:652</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC_040 - Check Order in My Account</h5>
+<span class='badge badge-success'>03.27.2026 12:47:11 pm</span>
+<span class='badge badge-danger'>03.27.2026 12:47:16 pm</span>
+<span class='badge badge-default'>00:00:04:652</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5">Verify completed order appears in My Account → Orders</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:47:11 pm</td>
+        <td>
+          Navigating to My Account
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:47:13 pm</td>
+        <td>
+          Going to Orders page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:47:15 pm</td>
+        <td>
+          Checking for orders
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:47:15 pm</td>
+        <td>
+          Orders found in My Account: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:47:16 pm</td>
+        <td>
+          Test PASSED
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_040_CheckOrderInMyAccount_20260327_124715.png' src="C:\Users\2457211\Downloads\nopcommerce-framework_2\nopcommerce-framework/screenshots/TC_040_CheckOrderInMyAccount_20260327_124715.png">
+    
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Mar 27, 2026 12:39:52 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Mar 27, 2026 12:47:23 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>28</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='96%'>
+<b>28</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='3%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='39%'><b>68</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>1</b> events failed,
+<b data-tooltip='%'>103</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"TC_001 - Valid Registration":8.312,"TC_002 - Registration with Invalid Email":3.08,"TC_003 - Duplicate Email Registration":12.375,"TC_004 - Mandatory Fields Validation":1.173,"TC_005 - Weak Password Validation":4.221,"TC_006 - Registration Without Newsletter":8.912,"TC_007 - Password Mismatch":3.646,"TC_008 - Valid Login":5.328,"TC_009 - Login with Wrong Password":2.957,"TC_010 - Login with Unregistered Email":3.108,"TC_011 - Login with Invalid Credentials":3.168,"TC_012 - Login with Blank Fields":2.207,"TC_013 - Logout Functionality":8.14,"TC_014 - Valid Search: Apple iCam":4.454,"TC_014 - Valid Search: Leica T Mirrorless Digital Camera":4.858,"TC_014 - Valid Search: Nikon D5500 DSLR":5.332,"TC_015 - Search with No Results":3.657,"TC_016 - Search with Partial Keyword":4.128,"TC_017 - Search with Special Characters":4.272,"TC_018 - Search with Category Filter":4.911,"TC_028 - Add Products to Wishlist":134.706,"TC_029 - Remove Product from Wishlist":9.835,"TC_030 - Move Wishlist Item to Cart":7.517,"TC_020 - Add Single Item to Cart":14.479,"TC_023 - Update Quantity in Cart":17.658,"TC_022 - Remove Item from Cart":16.701,"TC_032 - Checkout as Registered User":41.517,"TC_033 - Billing Address Validation":21.652,"TC_040 - Check Order in My Account":4.652
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Application</td>
+<td>nopCommerce Demo</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>Chrome</td>
+</tr>
+<tr>
+<td>Framework</td>
+<td>Selenium + TestNG + POM</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 28,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 68,
+failEvents: 1,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 103
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>
